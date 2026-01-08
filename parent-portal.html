@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parent Portal - Sui Generis Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <div class="logo-placeholder">🎓</div>
+                <h1>SUI GENERIS ACADEMY</h1>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="student-life.html">Student Life</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="downloads.html">Downloads</a></li>
+                <li><a href="parent-portal.html" class="active">Parent Portal</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h2>Parent Portal</h2>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="section">
+            <div class="container">
+                <h2>Welcome to the Parent Portal</h2>
+                <p class="lead">Access your child's academic progress, school announcements, and important documents.</p>
+                <p>The Parent Portal is designed to keep you connected with your child's education. Log in to view grades, attendance, upcoming events, and communicate with teachers.</p>
+            </div>
+        </section>
+
+        <!-- Portal Login -->
+        <section class="section portal-login-section">
+            <div class="container">
+                <div class="portal-login-container">
+                    <div class="login-box">
+                        <h3>Parent Login</h3>
+                        <form id="parentLoginForm" class="portal-form">
+                            <div class="form-group">
+                                <label for="parentEmail">Email Address *</label>
+                                <input type="email" id="parentEmail" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="parentPassword">Password *</label>
+                                <input type="password" id="parentPassword" name="password" required>
+                            </div>
+                            <div class="form-group checkbox">
+                                <input type="checkbox" id="rememberMe" name="remember">
+                                <label for="rememberMe">Remember me</label>
+                            </div>
+                            <button type="submit" class="submit-btn">Login</button>
+                        </form>
+                        <div id="parentLoginMessage" class="form-message"></div>
+                        <p class="portal-footer"><a href="contact.html">Forgot your password?</a></p>
+                    </div>
+
+                    <div class="portal-features">
+                        <h3>What You Can Access</h3>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <div class="feature-icon">📊</div>
+                                <h4>Academic Progress</h4>
+                                <p>View your child's grades and academic performance</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">📋</div>
+                                <h4>Attendance Records</h4>
+                                <p>Monitor attendance and absence reports</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">📢</div>
+                                <h4>School Announcements</h4>
+                                <p>Stay updated with important school news</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">📅</div>
+                                <h4>School Calendar</h4>
+                                <p>View events, holidays, and school activities</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">💬</div>
+                                <h4>Teacher Communication</h4>
+                                <p>Message teachers directly about your child</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">📝</div>
+                                <h4>Document Downloads</h4>
+                                <p>Access forms, reports, and important documents</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Getting Started -->
+        <section class="section">
+            <div class="container">
+                <h2>First Time Users?</h2>
+                <div class="getting-started">
+                    <div class="getting-started-step">
+                        <div class="step-number">1</div>
+                        <h3>Contact the School</h3>
+                        <p>Get your login credentials from the school office</p>
+                    </div>
+                    <div class="getting-started-step">
+                        <div class="step-number">2</div>
+                        <h3>Visit the Portal</h3>
+                        <p>Use the login section above to access your account</p>
+                    </div>
+                    <div class="getting-started-step">
+                        <div class="step-number">3</div>
+                        <h3>Update Your Profile</h3>
+                        <p>Add your contact information and preferences</p>
+                    </div>
+                    <div class="getting-started-step">
+                        <div class="step-number">4</div>
+                        <h3>Start Tracking Progress</h3>
+                        <p>Monitor your child's academic journey</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section">
+            <div class="container">
+                <h2>Parent Portal FAQs</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do I reset my password?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Click on "Forgot your password?" on the login page and follow the instructions sent to your registered email address.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Can both parents access the portal?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, both parents/guardians can have separate login credentials. Contact the school office to set this up.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How often is the information updated?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Grades and attendance are updated weekly. Important announcements are posted as soon as they're available.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Is the portal secure?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, the portal uses secure encryption to protect your personal information. Never share your login credentials.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sui Generis Academy</h4>
+                    <p>Dome Conca Estate, Accra</p>
+                    <p>Nurturing confident learners</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 +233 [Your Number]</p>
+                    <p>📧 info@suigenerisacademy.com</p>
+                    <p>🌐 www.suigenerisacademy.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com" target="_blank" title="Facebook">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" title="Instagram">Instagram</a>
+                        <a href="https://www.twitter.com" target="_blank" title="Twitter">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sui Generis Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - Sui Generis Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <div class="logo-placeholder">🎓</div>
+                <h1>SUI GENERIS ACADEMY</h1>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="admissions.html" class="active">Admissions</a></li>
+                <li><a href="student-life.html">Student Life</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="downloads.html">Downloads</a></li>
+                <li><a href="parent-portal.html">Parent Portal</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h2>Admissions</h2>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="section">
+            <div class="container">
+                <h2>Join Our School Family</h2>
+                <p class="lead">We're excited to welcome new families to our school community!</p>
+                <p>The admission process at Sui Generis Academy is designed to be smooth and welcoming. We evaluate each student to ensure proper class placement and to understand how we can best support their learning journey.</p>
+            </div>
+        </section>
+
+        <!-- How to Apply -->
+        <section class="section">
+            <div class="container">
+                <h2>How to Apply</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3>Get the Form</h3>
+                        <p>Pick up or download an admission form from our office or website.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3>Submit Documents</h3>
+                        <p>Return the completed form with a passport photo and birth certificate.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3>Assessment</h3>
+                        <p>Schedule a short meeting or assessment for proper class placement.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <h3>Welcome!</h3>
+                        <p>Receive your admission confirmation and join our school family!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Requirements -->
+        <section class="section">
+            <div class="container">
+                <h2>Admission Requirements</h2>
+                <p>Please prepare the following documents for your child's admission:</p>
+                <div class="requirements-grid">
+                    <div class="requirement-card">
+                        <h3>📋 Birth Certificate</h3>
+                        <p>Copy of birth certificate (certified)</p>
+                    </div>
+                    <div class="requirement-card">
+                        <h3>📸 Passport Photos</h3>
+                        <p>Two recent passport-sized photographs</p>
+                    </div>
+                    <div class="requirement-card">
+                        <h3>📄 School Report</h3>
+                        <p>Previous school report (if applicable)</p>
+                    </div>
+                    <div class="requirement-card">
+                        <h3>📋 Admission Form</h3>
+                        <p>Completed school admission form</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admission Inquiry Form -->
+        <section class="section form-section">
+            <div class="container">
+                <h2>Admission Inquiry Form</h2>
+                <p>Interested in learning more? Fill out this form and we'll get back to you shortly!</p>
+                <form id="admissionForm" class="admission-form">
+                    <div class="form-group">
+                        <label for="parentName">Parent/Guardian Name *</label>
+                        <input type="text" id="parentName" name="parentName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="childName">Child's Name *</label>
+                        <input type="text" id="childName" name="childName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="childAge">Child's Age *</label>
+                        <input type="number" id="childAge" name="childAge" min="2" max="12" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="classLevel">Interested Class Level *</label>
+                        <select id="classLevel" name="classLevel" required>
+                            <option value="">Select a class level</option>
+                            <option value="Crèche">Crèche</option>
+                            <option value="Nursery 1">Nursery 1</option>
+                            <option value="Nursery 2">Nursery 2</option>
+                            <option value="Kindergarten 1">Kindergarten 1</option>
+                            <option value="Kindergarten 2">Kindergarten 2</option>
+                            <option value="Primary 1">Primary 1</option>
+                            <option value="Primary 2">Primary 2</option>
+                            <option value="Primary 3">Primary 3</option>
+                            <option value="Primary 4">Primary 4</option>
+                            <option value="Primary 5">Primary 5</option>
+                            <option value="Primary 6">Primary 6</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Additional Information</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your child..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Inquiry</button>
+                </form>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What is the minimum age for admission to Crèche?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Children can be admitted to our Crèche from age 2 years and above.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What is your school calendar?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We follow the Ghana Education Service calendar with three academic terms per year.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do you offer transportation?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we provide reliable school bus service for students. Transportation fees are separate from tuition.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How often do you provide progress reports?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We provide progress reports at the end of each term and conduct parent-teacher conferences regularly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sui Generis Academy</h4>
+                    <p>Dome Conca Estate, Accra</p>
+                    <p>Nurturing confident learners</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 +233 [Your Number]</p>
+                    <p>📧 info@suigenerisacademy.com</p>
+                    <p>🌐 www.suigenerisacademy.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com" target="_blank" title="Facebook">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" title="Instagram">Instagram</a>
+                        <a href="https://www.twitter.com" target="_blank" title="Twitter">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sui Generis Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
